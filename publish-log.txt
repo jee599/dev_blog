@@ -443,6 +443,13 @@ SKIP (has id): posts/2026-11-27-1804-ai-knowledge.md
 SKIP (has id): posts/2026-11-28-0605-ai-knowledge.md
 SKIP (has id): posts/2026-11-28-1807-ai-knowledge.md
 SKIP (has id): posts/2026-11-29-0608-ai-knowledge.md
+
+PUBLISHING: posts/2026-11-29-1810-ai-knowledge.md
+  title: Claude Code Hook Exit Codes: exit 1 Let 19 'Blocked' Commands Run
+  tags: ['claudecode', 'claude', 'ai', 'tooling']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5143571 date=2026-11-29T09:11:41Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -559,4 +566,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
