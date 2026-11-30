@@ -1,5 +1,10 @@
 Fetching existing articles from DEV.to ...
-  Found 448 existing article(s) on DEV.to
+    attempt 1: HTTP 429
+    response body: Retry later
+
+    rate-limit-remaining=?  reset=?  retry-after=?
+    retrying in 17.3s ...
+  Found 449 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -445,13 +450,14 @@ SKIP (has id): posts/2026-11-28-1807-ai-knowledge.md
 SKIP (has id): posts/2026-11-29-0608-ai-knowledge.md
 SKIP (has id): posts/2026-11-29-1810-ai-knowledge.md
 SKIP (has id): posts/2026-11-30-0611-ai-knowledge.md
+SKIP (has id): posts/2026-11-30-1813-ai-knowledge.md
 
-PUBLISHING: posts/2026-11-30-1813-ai-knowledge.md
-  title: Ollama num_ctx Default: 312 of 500 RAG Prompts Silently Truncated
-  tags: ['llm', 'ai', 'python', 'tutorial']
+PUBLISHING: posts/2026-12-01-0616-ai-knowledge.md
+  title: GitHub Actions concurrency: 3 of 5 Deploys Canceled Without Asking
+  tags: ['devops', 'tooling', 'tutorial']
   creating article (published=True) ...
   create result: HTTP 201
-  PUBLISHED id=5150583 date=2026-11-30T09:16:22Z
+  PUBLISHED id=5154519 date=2026-11-30T21:18:56Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
