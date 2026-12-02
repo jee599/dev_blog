@@ -1,5 +1,5 @@
 Fetching existing articles from DEV.to ...
-  Found 452 existing article(s) on DEV.to
+  Found 453 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -449,13 +449,14 @@ SKIP (has id): posts/2026-11-30-1813-ai-knowledge.md
 SKIP (has id): posts/2026-12-01-0616-ai-knowledge.md
 SKIP (has id): posts/2026-12-01-1818-ai-knowledge.md
 SKIP (has id): posts/2026-12-02-0619-ai-knowledge.md
+SKIP (has id): posts/2026-12-02-1822-ai-knowledge.md
 
-PUBLISHING: posts/2026-12-02-1822-ai-knowledge.md
-  title: SQLite database is locked Despite busy_timeout: 287 Errors in 0.3ms
-  tags: ['python', 'performance', 'ai', 'automation']
+PUBLISHING: posts/2026-12-03-0624-ai-knowledge.md
+  title: Claude Prompt Caching in Parallel: 12 Calls, 12 Cache Writes, 0 Reads
+  tags: ['claude', 'llm', 'python', 'performance']
   creating article (published=True) ...
   create result: HTTP 201
-  PUBLISHED id=5165956 date=2026-12-02T09:24:53Z
+  PUBLISHED id=5170707 date=2026-12-02T21:26:40Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
