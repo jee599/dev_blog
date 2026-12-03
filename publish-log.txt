@@ -1,5 +1,5 @@
 Fetching existing articles from DEV.to ...
-  Found 454 existing article(s) on DEV.to
+  Found 455 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -451,13 +451,14 @@ SKIP (has id): posts/2026-12-01-1818-ai-knowledge.md
 SKIP (has id): posts/2026-12-02-0619-ai-knowledge.md
 SKIP (has id): posts/2026-12-02-1822-ai-knowledge.md
 SKIP (has id): posts/2026-12-03-0624-ai-knowledge.md
+SKIP (has id): posts/2026-12-03-1826-ai-knowledge.md
 
-PUBLISHING: posts/2026-12-03-1826-ai-knowledge.md
-  title: KV Cache Math: Llama 3.1 8B Needs 16 GiB for One 128K Request
-  tags: ['llm', 'machinelearning', 'performance', 'python']
+PUBLISHING: posts/2026-12-04-0627-ai-knowledge.md
+  title: TextDecoder Without stream: true Broke 212 of 3,000 LLM Streams
+  tags: ['llm', 'ai', 'tutorial']
   creating article (published=True) ...
   create result: HTTP 201
-  PUBLISHED id=5174434 date=2026-12-03T09:27:57Z
+  PUBLISHED id=5178764 date=2026-12-03T21:29:35Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
