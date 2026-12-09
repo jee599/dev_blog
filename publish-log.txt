@@ -453,6 +453,13 @@ SKIP (has id): posts/2026-12-02-1822-ai-knowledge.md
 SKIP (has id): posts/2026-12-03-0624-ai-knowledge.md
 SKIP (has id): posts/2026-12-03-1826-ai-knowledge.md
 SKIP (has id): posts/2026-12-04-0627-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-09-1724-ai-knowledge.md
+  title: Exponential Backoff Without Jitter: 1,904 Claude 429s in One Batch
+  tags: ['python', 'llm', 'ai', 'performance']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5220973 date=2026-12-09T08:25:31Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -569,4 +576,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
