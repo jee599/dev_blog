@@ -1,5 +1,5 @@
 Fetching existing articles from DEV.to ...
-  Found 460 existing article(s) on DEV.to
+  Found 461 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -457,13 +457,7 @@ SKIP (has id): posts/2026-12-09-1724-ai-knowledge.md
 SKIP (has id): posts/2026-12-10-0525-ai-knowledge.md
 SKIP (has id): posts/2026-12-11-1726-ai-knowledge.md
 SKIP (has id): posts/2026-12-12-0532-ai-knowledge.md
-
-PUBLISHING: posts/2026-12-13-1734-ai-knowledge.md
-  title: Silero VAD Endpointing: 500ms of Silence Cut Off 97 of 412 Answers
-  tags: ['ai', 'python', 'machinelearning', 'performance']
-  creating article (published=True) ...
-  create result: HTTP 201
-  PUBLISHED id=5253266 date=2026-12-13T08:37:56Z
+SKIP (has id): posts/2026-12-13-1734-ai-knowledge.md
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -580,4 +574,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 1 published, 0 failed
+Done: 0 published, 0 failed
