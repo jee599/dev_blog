@@ -458,6 +458,13 @@ SKIP (has id): posts/2026-12-10-0525-ai-knowledge.md
 SKIP (has id): posts/2026-12-11-1726-ai-knowledge.md
 SKIP (has id): posts/2026-12-12-0532-ai-knowledge.md
 SKIP (has id): posts/2026-12-13-1734-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-14-0537-ai-knowledge.md
+  title: asyncio.gather return_exceptions: 400 Claude Calls, 799 Paid For
+  tags: ['python', 'ai', 'llm', 'automation']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5256806 date=2026-12-13T20:39:17Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -574,4 +581,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
