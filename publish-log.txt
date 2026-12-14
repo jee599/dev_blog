@@ -459,6 +459,13 @@ SKIP (has id): posts/2026-12-11-1726-ai-knowledge.md
 SKIP (has id): posts/2026-12-12-0532-ai-knowledge.md
 SKIP (has id): posts/2026-12-13-1734-ai-knowledge.md
 SKIP (has id): posts/2026-12-14-0537-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-14-1739-ai-knowledge.md
+  title: docker stop Takes 10 Seconds? Your App Is PID 1 and Ignores SIGTERM
+  tags: ['devops', 'tooling', 'tutorial', 'cli']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5260717 date=2026-12-14T08:40:47Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -575,4 +582,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
