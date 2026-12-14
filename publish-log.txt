@@ -1,5 +1,5 @@
 Fetching existing articles from DEV.to ...
-  Found 462 existing article(s) on DEV.to
+  Found 463 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -459,13 +459,14 @@ SKIP (has id): posts/2026-12-11-1726-ai-knowledge.md
 SKIP (has id): posts/2026-12-12-0532-ai-knowledge.md
 SKIP (has id): posts/2026-12-13-1734-ai-knowledge.md
 SKIP (has id): posts/2026-12-14-0537-ai-knowledge.md
+SKIP (has id): posts/2026-12-14-1739-ai-knowledge.md
 
-PUBLISHING: posts/2026-12-14-1739-ai-knowledge.md
-  title: docker stop Takes 10 Seconds? Your App Is PID 1 and Ignores SIGTERM
-  tags: ['devops', 'tooling', 'tutorial', 'cli']
+PUBLISHING: posts/2026-12-15-0540-ai-knowledge.md
+  title: Reciprocal Rank Fusion k=60: Why Hybrid Search Buried My Exact Match
+  tags: ['llm', 'machinelearning', 'ai', 'python']
   creating article (published=True) ...
   create result: HTTP 201
-  PUBLISHED id=5260717 date=2026-12-14T08:40:47Z
+  PUBLISHED id=5265947 date=2026-12-14T20:42:45Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
