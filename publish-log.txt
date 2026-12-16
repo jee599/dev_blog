@@ -1,5 +1,5 @@
 Fetching existing articles from DEV.to ...
-  Found 464 existing article(s) on DEV.to
+  Found 465 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -461,6 +461,11 @@ SKIP (has id): posts/2026-12-13-1734-ai-knowledge.md
 SKIP (has id): posts/2026-12-14-0537-ai-knowledge.md
 SKIP (has id): posts/2026-12-14-1739-ai-knowledge.md
 SKIP (has id): posts/2026-12-15-0540-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-17-0607-ai-knowledge.md
+  title: Claude Tool Use Streaming: One 64 KB Call Got Parsed 5,343 Times
+  tags: ['claude', 'ai', 'python', 'performance']
+  DUPLICATE found on DEV.to (id=5287277) — writing id to file
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -577,4 +582,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
