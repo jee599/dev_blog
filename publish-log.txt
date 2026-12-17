@@ -463,6 +463,13 @@ SKIP (has id): posts/2026-12-14-1739-ai-knowledge.md
 SKIP (has id): posts/2026-12-15-0540-ai-knowledge.md
 SKIP (has id): posts/2026-12-17-0607-ai-knowledge.md
 SKIP (has id): posts/2026-12-17-1819-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-18-0620-ai-knowledge.md
+  title: GitHub Actions Cache Never Updates: Exact Key Hits Skip the Save
+  tags: ['devops', 'tooling', 'tutorial', 'productivity']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5296959 date=2026-12-17T21:21:51Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -579,4 +586,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
