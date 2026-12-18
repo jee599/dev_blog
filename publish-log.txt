@@ -464,6 +464,13 @@ SKIP (has id): posts/2026-12-15-0540-ai-knowledge.md
 SKIP (has id): posts/2026-12-17-0607-ai-knowledge.md
 SKIP (has id): posts/2026-12-17-1819-ai-knowledge.md
 SKIP (has id): posts/2026-12-18-0620-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-19-0621-ai-knowledge.md
+  title: Speculative Decoding Math: Why 60% Acceptance Means 1.7x, Not 3x
+  tags: ['llm', 'performance', 'machinelearning', 'python']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5306877 date=2026-12-18T21:23:56Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -580,4 +587,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
