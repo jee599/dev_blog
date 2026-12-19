@@ -465,6 +465,13 @@ SKIP (has id): posts/2026-12-17-0607-ai-knowledge.md
 SKIP (has id): posts/2026-12-17-1819-ai-knowledge.md
 SKIP (has id): posts/2026-12-18-0620-ai-knowledge.md
 SKIP (has id): posts/2026-12-19-0621-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-19-1823-ai-knowledge.md
+  title: Python subprocess.wait() Deadlock: 41 of 500 Claude Code Runs Hung
+  tags: ['claudecode', 'python', 'automation', 'ai']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5310775 date=2026-12-19T09:25:42Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -581,4 +588,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
