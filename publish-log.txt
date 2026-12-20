@@ -1,5 +1,5 @@
 Fetching existing articles from DEV.to ...
-  Found 469 existing article(s) on DEV.to
+  Found 470 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -466,13 +466,7 @@ SKIP (has id): posts/2026-12-17-1819-ai-knowledge.md
 SKIP (has id): posts/2026-12-18-0620-ai-knowledge.md
 SKIP (has id): posts/2026-12-19-0621-ai-knowledge.md
 SKIP (has id): posts/2026-12-19-1823-ai-knowledge.md
-
-PUBLISHING: posts/2026-12-20-0653-ai-knowledge.md
-  title: Claude Batch API Results Out of Order: 61 of 500 Scores Misassigned
-  tags: ['claude', 'ai', 'python', 'automation']
-  creating article (published=True) ...
-  create result: HTTP 201
-  PUBLISHED id=5314909 date=2026-12-19T21:55:19Z
+SKIP (has id): posts/2026-12-20-0653-ai-knowledge.md
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -589,4 +583,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 1 published, 0 failed
+Done: 0 published, 0 failed
