@@ -1,5 +1,10 @@
 Fetching existing articles from DEV.to ...
-  Found 471 existing article(s) on DEV.to
+    attempt 1: HTTP 429
+    response body: Retry later
+
+    rate-limit-remaining=?  reset=?  retry-after=?
+    retrying in 16.5s ...
+  Found 472 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
 SKIP (korean filename): posts/2026-03-14-gemini-750m-ads-ko.md
@@ -468,13 +473,7 @@ SKIP (has id): posts/2026-12-19-0621-ai-knowledge.md
 SKIP (has id): posts/2026-12-19-1823-ai-knowledge.md
 SKIP (has id): posts/2026-12-20-0653-ai-knowledge.md
 SKIP (has id): posts/2026-12-21-0655-ai-knowledge.md
-
-PUBLISHING: posts/2026-12-22-0656-ai-knowledge.md
-  title: LLM-as-Judge Position Bias: Swapping A/B Flipped 87 of 400 Verdicts
-  tags: ['llm', 'ai', 'machinelearning', 'python']
-  creating article (published=True) ...
-  create result: HTTP 201
-  PUBLISHED id=5332438 date=2026-12-21T21:58:17Z
+SKIP (has id): posts/2026-12-22-0656-ai-knowledge.md
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -591,4 +590,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 1 published, 0 failed
+Done: 0 published, 0 failed
