@@ -1,4 +1,9 @@
 Fetching existing articles from DEV.to ...
+    attempt 1: HTTP 429
+    response body: Retry later
+
+    rate-limit-remaining=?  reset=?  retry-after=?
+    retrying in 18.2s ...
   Found 475 existing article(s) on DEV.to
 
 SKIP (korean filename): posts/2026-03-14-anthropic-partner-network-100m-ko.md
@@ -472,6 +477,13 @@ SKIP (has id): posts/2026-12-22-0656-ai-knowledge.md
 SKIP (has id): posts/2026-12-22-1858-ai-knowledge.md
 SKIP (has id): posts/2026-12-23-0715-ai-knowledge.md
 SKIP (has id): posts/2026-12-23-1922-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-26-0800-ai-knowledge.md
+  title: Claude Code StructuredOutput Errors: 4 of 90 Agents Never Recovered
+  tags: ['ai', 'claudecode', 'automation', 'python']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5371867 date=2026-12-25T23:06:13Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -588,4 +600,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
