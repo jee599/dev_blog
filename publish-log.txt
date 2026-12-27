@@ -474,6 +474,13 @@ SKIP (has id): posts/2026-12-23-0715-ai-knowledge.md
 SKIP (has id): posts/2026-12-23-1922-ai-knowledge.md
 SKIP (has id): posts/2026-12-26-0800-ai-knowledge.md
 SKIP (has id): posts/2026-12-26-2005-ai-knowledge.md
+
+PUBLISHING: posts/2026-12-27-1154-ai-knowledge.md
+  title: Claude Code Bash Output Limit: 5,536 of 6,674 Files Never Opened
+  tags: ['claudecode', 'ai', 'productivity', 'tooling']
+  creating article (published=True) ...
+  create result: HTTP 201
+  PUBLISHED id=5381312 date=2026-12-27T03:02:27Z
 SKIP (has id): posts/agentcrow-launch-en.md
 SKIP (has id): posts/ai-agent-i18n-tarot-compatibility-en.md
 SKIP (has id): posts/ai-content-full-automation-en.md
@@ -590,4 +597,4 @@ SKIP (has id): posts/trading-bot-win-rate-lie-en.md
 SKIP (korean filename): posts/trading-bot-win-rate-lie-ko.md
 SKIP (has id): posts/writing-claude-code-book-with-claude-code-en.md
 
-Done: 0 published, 0 failed
+Done: 1 published, 0 failed
